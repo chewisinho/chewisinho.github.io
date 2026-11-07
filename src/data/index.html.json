@@ -12,6 +12,24 @@
   "research": {
     "publications": [
       {
+        "authors": "Eric Regis and Sinho Chewi",
+        "date": "November 2026",
+        "links": [
+          {
+            "link": "https://arxiv.org/abs/2611.08358",
+            "name": "arXiv"
+          },
+          {
+            "link": "/bibs/RegChe26Unifying.bib",
+            "name": ".bib"
+          }
+        ],
+        "title": "Unifying central flow, rod flow, and the edge coupling",
+        "tags": [
+          "Optimization"
+        ]
+      },
+      {
         "authors": "Fan Chen, Sinho Chewi, Jianfeng Lu, and Matthew Zhang",
         "date": "October 2026",
         "links": [
