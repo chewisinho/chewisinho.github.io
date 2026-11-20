@@ -20,6 +20,10 @@
             "name": "arXiv"
           },
           {
+            "link": "https://drive.google.com/file/d/1XEzAVAb9TFaovH_GTiV-65YUyT24gPxq/view?usp=sharing",
+            "name": "Slides"
+          },
+          {
             "link": "/bibs/RegChe26Unifying.bib",
             "name": ".bib"
           }
@@ -242,7 +246,7 @@
             "name": "arXiv"
           },
           {
-            "link": "https://icml.cc/virtual/2026/oral/71132",
+            "link": "https://proceedings.mlr.press/v306/chen26p.html",
             "name": "ICML 2026 <b>(Outstanding Paper Award)</b>"
           },
           {
